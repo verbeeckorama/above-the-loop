@@ -138,7 +138,7 @@ export function renderHomePage(assets: PageAssets): string {
     </main>`
 
   return layout({
-    title: `${SITE_NAME} — ${AUTHOR}`,
+    title: `${SITE_NAME}: ${AUTHOR}`,
     description:
       "Hans Verbeeck's personal notebook on how leadership, organisations, and individual roles evolve as routine execution moves inside automated loops.",
     assets,
@@ -178,7 +178,7 @@ export function renderEssayPage(essay: Essay, assets: PageAssets): string {
     </main>`
 
   return layout({
-    title: essay.title === SITE_NAME ? `${essay.title} — ${AUTHOR}` : `${essay.title} — ${SITE_NAME}`,
+    title: essay.title === SITE_NAME ? `${essay.title}: ${AUTHOR}` : `${essay.title}: ${SITE_NAME}`,
     description: essay.subtitle,
     assets,
     body,
@@ -196,7 +196,7 @@ export function renderNotFoundPage(assets: PageAssets): string {
     </main>`
 
   return layout({
-    title: `Page not found — ${SITE_NAME}`,
+    title: `Page not found: ${SITE_NAME}`,
     description: 'The requested page could not be found.',
     assets,
     body,
